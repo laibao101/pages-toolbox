@@ -1,6 +1,6 @@
 # 网页工具目录
 
-个人 GitHub Pages 工具入口，目前收录排班日历闹钟和墨水屏月排班。
+个人 GitHub Pages 工具入口，目前收录排班日历闹钟、今日排班桌面组件和墨水屏月排班。
 
 访问页面：<https://laibao101.github.io/pages-toolbox/>
 
