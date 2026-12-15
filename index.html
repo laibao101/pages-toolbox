@@ -65,6 +65,11 @@
     .title-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
     h2 { margin: 0; font-size: 16px; line-height: 1.45; }
     .tag { color: var(--muted); font-size: 11px; }
+    .version-badge {
+      display: inline-block; padding: 2px 7px; border-radius: 4px;
+      color: var(--green); background: var(--green-pale); font-size: 11px;
+      font-variant-numeric: tabular-nums;
+    }
     .description { margin: 4px 0 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
     .links { display: flex; align-items: center; gap: 15px; white-space: nowrap; }
     .open-link {
@@ -104,28 +109,29 @@
           <article class="tool">
             <div class="icon alarm"><img src="assets/alarm-icon.svg" alt=""></div>
             <div class="details">
-              <div class="title-row"><h2>排班日历闹钟</h2><span class="tag">Android · vivo</span></div>
+              <div class="title-row"><h2>排班日历闹钟</h2><span class="tag">Android · vivo</span><span class="version-badge" data-version="alarm" aria-label="当前版本 0.1.31">v0.1.31</span></div>
               <p class="description">导入每日排班，预览后将上班提醒写入手机日历，并下载应用安装包。</p>
             </div>
             <div class="links">
               <a class="open-link alarm" href="https://laibao101.github.io/vivo-alarm-download/">打开工具</a>
-              <a class="source-link" href="https://github.com/laibao101/vivo-alarm-check">源码</a>
+              <a class="source-link" href="https://github.com/laibao101/vivo-alarm-check" title="私有仓库，需要登录有访问权限的 GitHub 账号">源码（需登录）</a>
             </div>
           </article>
           <article class="tool">
-            <div class="icon epd"><img src="assets/widget-icon.svg" alt=""></div>
+            <div class="icon epd"><img src="assets/widget-icon.png" alt=""></div>
             <div class="details">
-              <div class="title-row"><h2>今日排班</h2><span class="tag">Android · 桌面组件</span></div>
-              <p class="description">导入月排班，在紧凑的桌面组件中查看今天的班次与时间。</p>
+              <div class="title-row"><h2>排班日历</h2><span class="tag">Android · 桌面组件</span><span class="version-badge" data-version="widget" aria-label="当前版本 2.1">v2.1</span></div>
+              <p class="description">日历查看整月排班，2×1 桌面组件显示今天和明天的班次与时间。</p>
             </div>
             <div class="links">
-              <a class="open-link epd" href="https://laibao101.github.io/vivo-shift-widget-download/">下载应用</a>
+              <a class="open-link epd" href="https://laibao101.github.io/vivo-shift-widget-download/">打开工具</a>
+              <a class="source-link" href="https://github.com/laibao101/vivo-shift-widget" title="私有仓库，需要登录有访问权限的 GitHub 账号">源码（需登录）</a>
             </div>
           </article>
           <article class="tool">
             <div class="icon epd"><img src="assets/epd-icon.png" alt=""></div>
             <div class="details">
-              <div class="title-row"><h2>墨水屏月排班</h2><span class="tag">Web Bluetooth · Chrome</span></div>
+              <div class="title-row"><h2>墨水屏月排班</h2><span class="tag">Web Bluetooth · Chrome</span><span class="version-badge" data-version="epd" aria-label="网页版本 1.0.0">v1.0.0</span></div>
               <p class="description">导入 CSV 月排班，未填写日期自动按休息处理，再通过蓝牙写入电子价签。</p>
             </div>
             <div class="links">
@@ -135,8 +141,9 @@
           </article>
         </div>
       </section>
-      <footer class="footer">网页工具目录</footer>
+      <footer class="footer">网页工具目录 · 私有源码仓库需要登录有访问权限的 GitHub 账号，否则 GitHub 会显示 404。</footer>
     </main>
   </div>
+  <script src="versions.js"></script>
 </body>
 </html>
