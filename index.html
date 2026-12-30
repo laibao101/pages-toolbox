@@ -61,6 +61,7 @@
     .icon img { display: block; width: 31px; height: 31px; object-fit: contain; }
     .icon.alarm { background: var(--blue-pale); }
     .icon.epd { background: var(--green-pale); }
+    .icon.skills { background: #edf1e7; }
     .details { min-width: 0; }
     .title-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
     h2 { margin: 0; font-size: 16px; line-height: 1.45; }
@@ -79,6 +80,8 @@
     }
     .open-link.alarm { background: var(--blue); }
     .open-link.epd { background: var(--green); }
+    .open-link.skills { background: #365c3b; }
+    .skills-section { margin-top: 28px; }
     .source-link { color: var(--muted); font-size: 12px; text-decoration-thickness: 1px; text-underline-offset: 3px; }
     .footer { margin-top: 23px; padding-top: 13px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
     @media (max-width: 600px) {
@@ -96,12 +99,12 @@
   <div class="shell">
     <header class="topbar">
       <div class="brand"><span class="brand-mark" aria-hidden="true">L</span><span>网页工具</span></div>
-      <span class="count">3 个可用工具</span>
+      <span class="count">3 个工具 · 2 个 Skills</span>
     </header>
     <main>
       <section class="intro" aria-labelledby="page-title">
         <h1 id="page-title">我的工具</h1>
-        <p>从这里打开工具、下载安装包，或查看对应仓库。</p>
+        <p>从这里打开工具、下载安装包，或找到常用的创作 Skills。</p>
       </section>
       <section aria-labelledby="tool-list-title">
         <h2 class="section-label" id="tool-list-title">已发布</h2>
@@ -140,6 +143,19 @@
             </div>
           </article>
         </div>
+      </section>
+      <section class="skills-section" aria-labelledby="creative-skills-title">
+        <h2 class="section-label" id="creative-skills-title">创作 Skills</h2>
+        <article class="tool">
+          <div class="icon skills"><img src="assets/skills-icon.svg" alt=""></div>
+          <div class="details">
+            <div class="title-row"><h2>图片与视频创作</h2><span class="tag">Codex · 2 个技能</span></div>
+            <p class="description">TinySnow 生图修图、旅行 Vlog 剪辑，一处查看技能、安装方式和调用示例。</p>
+          </div>
+          <div class="links">
+            <a class="open-link skills" href="skills/">打开技能入口</a>
+          </div>
+        </article>
       </section>
       <footer class="footer">网页工具目录 · 私有源码仓库需要登录有访问权限的 GitHub 账号，否则 GitHub 会显示 404。</footer>
     </main>
