@@ -61,7 +61,8 @@
     .icon img { display: block; width: 31px; height: 31px; object-fit: contain; }
     .icon.alarm { background: var(--blue-pale); }
     .icon.epd { background: var(--green-pale); }
-    .icon.skills { background: #edf1e7; }
+    .icon.image-skill { background: #edf1e7; }
+    .icon.video-skill { background: #f2ece2; }
     .details { min-width: 0; }
     .title-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
     h2 { margin: 0; font-size: 16px; line-height: 1.45; }
@@ -80,7 +81,8 @@
     }
     .open-link.alarm { background: var(--blue); }
     .open-link.epd { background: var(--green); }
-    .open-link.skills { background: #365c3b; }
+    .open-link.image-skill { background: #365c3b; }
+    .open-link.video-skill { background: #78613f; }
     .skills-section { margin-top: 28px; }
     .source-link { color: var(--muted); font-size: 12px; text-decoration-thickness: 1px; text-underline-offset: 3px; }
     .footer { margin-top: 23px; padding-top: 13px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
@@ -146,16 +148,30 @@
       </section>
       <section class="skills-section" aria-labelledby="creative-skills-title">
         <h2 class="section-label" id="creative-skills-title">创作 Skills</h2>
-        <article class="tool">
-          <div class="icon skills"><img src="assets/skills-icon.svg" alt=""></div>
-          <div class="details">
-            <div class="title-row"><h2>图片与视频创作</h2><span class="tag">Codex · 2 个技能</span></div>
-            <p class="description">TinySnow 生图修图、旅行 Vlog 剪辑，一处查看技能、安装方式和调用示例。</p>
-          </div>
-          <div class="links">
-            <a class="open-link skills" href="skills/">打开技能入口</a>
-          </div>
-        </article>
+        <div class="tools">
+          <article class="tool" aria-labelledby="image-skill-title">
+            <div class="icon image-skill"><img src="assets/image-skill-icon.svg" alt=""></div>
+            <div class="details">
+              <div class="title-row"><h2 id="image-skill-title">TinySnow 生图与修图</h2><span class="tag">Codex · 图片创作</span></div>
+              <p class="description">产品精修、换背景、重新布光，支持批量处理、断点续跑和保存提示词。</p>
+            </div>
+            <div class="links">
+              <a class="open-link image-skill" href="https://github.com/laibao101/tinysnow-imagegen" title="私有仓库，需要登录有访问权限的 GitHub 账号" aria-label="查看 TinySnow 生图与修图仓库，需登录">查看仓库</a>
+              <a class="source-link" href="https://github.com/laibao101/tinysnow-imagegen/archive/refs/heads/main.zip" title="需登录有访问权限的 GitHub 账号" aria-label="下载 TinySnow 生图与修图技能包，需登录">下载技能包</a>
+            </div>
+          </article>
+          <article class="tool" aria-labelledby="video-skill-title">
+            <div class="icon video-skill"><img src="assets/video-skill-icon.svg" alt=""></div>
+            <div class="details">
+              <div class="title-row"><h2 id="video-skill-title">旅行 Vlog 剪辑</h2><span class="tag">Codex · 视频剪辑</span></div>
+              <p class="description">用本地视频与照片编排旅行故事，完成转场、中文文案、调色和成片检查。</p>
+            </div>
+            <div class="links">
+              <a class="open-link video-skill" href="https://github.com/laibao101/travel-vlog-skill" title="私有仓库，需要登录有访问权限的 GitHub 账号" aria-label="查看旅行 Vlog 剪辑仓库，需登录">查看仓库</a>
+              <a class="source-link" href="https://github.com/laibao101/travel-vlog-skill/archive/refs/heads/main.zip" title="需登录有访问权限的 GitHub 账号" aria-label="下载旅行 Vlog 剪辑技能包，需登录">下载技能包</a>
+            </div>
+          </article>
+        </div>
       </section>
       <footer class="footer">网页工具目录 · 私有源码仓库需要登录有访问权限的 GitHub 账号，否则 GitHub 会显示 404。</footer>
     </main>
