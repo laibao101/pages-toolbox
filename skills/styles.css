@@ -53,16 +53,20 @@ h1 { margin: 16px 0 17px; font-size: clamp(30px, 4.2vw, 44px); font-weight: 700;
 .card-visual { position: relative; height: 209px; overflow: hidden; border-bottom: 1px solid #23352c0a; }
 .image-visual { background: #eaf0e2; }
 .video-visual { background: #eee9df; }
+.editing-visual { background: #e9eef5; }
 .visual-label { position: absolute; left: 23px; top: 17px; font-size: 11px; color: #637456; font-variant-numeric: tabular-nums; }
 .visual-label > span { margin-left: 11px; font-size: 9px; letter-spacing: 1.8px; }
 .video-visual .visual-label { color: #7f7560; }
+.editing-visual .visual-label { color: #5e7590; }
 .card-visual > svg { position: absolute; width: 100%; height: 168px; top: 28px; left: 0; }
 .visual-caption { position: absolute; bottom: 12px; right: 20px; font-size: 9px; letter-spacing: 2px; color: #687b5c; }
 .video-visual .visual-caption { color: #7e7664; }
+.editing-visual .visual-caption { color: #5e7590; }
 .card-body { padding: 25px 28px 21px; }
 .card-kicker { display: flex; gap: 9px; align-items: center; margin-bottom: 10px; font-size: 10px; }
 .skill-type { color: #4f7044; font-weight: 600; }
 .video-card .skill-type { color: #8a6f4a; }
+.editing-card .skill-type { color: #4b6288; }
 .private-tag { display: inline-flex; align-items: center; gap: 4px; padding-left: 9px; color: var(--muted); border-left: 1px solid var(--line); font-size: 10px; line-height: 1; }
 h3 { margin: 0; font-size: 23px; line-height: 1.5; letter-spacing: -.6px; font-weight: 650; }
 .card-summary { margin: 12px 0 20px; color: var(--muted); font-size: 13px; line-height: 1.95; }
@@ -70,6 +74,7 @@ h3 { margin: 0; font-size: 23px; line-height: 1.5; letter-spacing: -.6px; font-w
 .features li { display: flex; align-items: baseline; gap: 9px; }
 .features li::before { content: "✓"; color: #749066; font-size: 12px; }
 .video-card .features li::before { color: #a38b66; }
+.editing-card .features li::before { color: #7893ac; }
 .invoke-block { margin: 25px 0 21px; padding: 13px 14px; border: 1px solid #e8ece5; background: #f8faf6; border-radius: 6px; }
 .field-label { display: block; margin-bottom: 5px; font-size: 10px; color: var(--muted); }
 .invoke-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
@@ -83,6 +88,8 @@ code { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
 .image-button:hover { background: #294a2d; }
 .video-button { background: #3e5147; }
 .video-button:hover { background: #293c31; }
+.editing-button { background: #4b6288; }
+.editing-button:hover { background: #354d72; }
 .download-link { display: inline-flex; align-items: center; gap: 7px; padding: 9px 0; font-size: 12px; color: #5a695c; text-decoration: none; }
 .download-link:hover { text-decoration: underline; }
 .card-footnote { margin: 15px 0 0; font-size: 10px; line-height: 1.7; color: #707c70; }
@@ -122,6 +129,12 @@ dialog p { font-size: 13px; color: var(--muted); }
 dialog textarea { display: block; resize: vertical; width: 100%; min-height: 150px; margin: 16px 0; padding: 12px; border: 1px solid var(--line); border-radius: 5px; font: 13px/1.8 "SFMono-Regular", Consolas, monospace; color: var(--ink); background: #f7f9f4; }
 .no-script { margin: 20px; font-size: 13px; color: var(--muted); text-align: center; }
 @media (min-width: 1200px) { .shell { max-width: 1060px; } }
+@media (min-width: 1000px) {
+  .skill-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .card-body { padding-left: 20px; padding-right: 20px; }
+  .card-actions { gap: 16px; }
+  .invoke-block { padding-left: 12px; padding-right: 12px; }
+}
 @media (max-width: 760px) {
   .shell { width: min(100% - 36px, 580px); }
   .topbar { min-height: 71px; gap: 10px; }

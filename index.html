@@ -63,6 +63,7 @@
     .icon.epd { background: var(--green-pale); }
     .icon.image-skill { background: #edf1e7; }
     .icon.video-skill { background: #f2ece2; }
+    .icon.editing-skill { background: #e9eef6; }
     .details { min-width: 0; }
     .title-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
     h2 { margin: 0; font-size: 16px; line-height: 1.45; }
@@ -83,6 +84,7 @@
     .open-link.epd { background: var(--green); }
     .open-link.image-skill { background: #365c3b; }
     .open-link.video-skill { background: #78613f; }
+    .open-link.editing-skill { background: #4b6288; }
     .skills-section { margin-top: 28px; }
     .source-link { color: var(--muted); font-size: 12px; text-decoration-thickness: 1px; text-underline-offset: 3px; }
     .footer { margin-top: 23px; padding-top: 13px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
@@ -101,7 +103,7 @@
   <div class="shell">
     <header class="topbar">
       <div class="brand"><span class="brand-mark" aria-hidden="true">L</span><span>网页工具</span></div>
-      <span class="count">3 个工具 · 2 个 Skills</span>
+      <span class="count">3 个工具 · 3 个 Skills</span>
     </header>
     <main>
       <section class="intro" aria-labelledby="page-title">
@@ -158,6 +160,17 @@
             <div class="links">
               <a class="open-link image-skill" href="https://github.com/laibao101/tinysnow-imagegen" title="私有仓库，需要登录有访问权限的 GitHub 账号" aria-label="查看 TinySnow 生图与修图仓库，需登录">查看仓库</a>
               <a class="source-link" href="https://github.com/laibao101/tinysnow-imagegen/archive/refs/heads/main.zip" title="需登录有访问权限的 GitHub 账号" aria-label="下载 TinySnow 生图与修图技能包，需登录">下载技能包</a>
+            </div>
+          </article>
+          <article class="tool" aria-labelledby="editing-skill-title">
+            <div class="icon editing-skill"><img src="assets/editing-skill-icon.svg" alt=""></div>
+            <div class="details">
+              <div class="title-row"><h2 id="editing-skill-title">通用视频剪辑</h2><span class="tag">Codex · 内容与交付</span></div>
+              <p class="description">按用途和素材选择结构，适配口播、教程、展示与生活记录，完成剪辑和多规格交付。</p>
+            </div>
+            <div class="links">
+              <a class="open-link editing-skill" href="https://github.com/laibao101/video-editing-skill" title="私有仓库，需要登录有访问权限的 GitHub 账号" aria-label="查看通用视频剪辑仓库，需登录">查看仓库</a>
+              <a class="source-link" href="https://github.com/laibao101/video-editing-skill/archive/refs/heads/main.zip" title="需登录有访问权限的 GitHub 账号" aria-label="下载通用视频剪辑技能包，需登录">下载技能包</a>
             </div>
           </article>
           <article class="tool" aria-labelledby="video-skill-title">
